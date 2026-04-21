@@ -1,3 +1,6 @@
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-App-red)
+
 # 💊 Pharma Sales Analytics Dashboard
 
 An interactive analytics dashboard built using **Streamlit** and **Plotly** to simulate pharma sales insights and support data-driven decision-making.
